@@ -1,8 +1,7 @@
  Christiana Ogunjobi
 ---
-
 ##  Sobre mí
-Soy una estudiante de Desarrollo de Aplicaciones Web apasionada por la tecnología y por el proceso de transformar ideas en aplicaciones web. Me caracterizo por ser responsable, adaptable y creativa, con interés en el desarrollo Full Stack y en crear soluciones web funcionales, intuitivas y bien estructuradas.  
+Soy una estudiante de Desarrollo de Aplicaciones Web apasionada por la tecnología y por el proceso de transformar ideas en aplicaciones web. Me caracterizo por ser responsable, adaptable y creativa, con interés en el desarrollo Full Stack y en crear soluciones digitales funcionales, intuitivas y bien estructuradas.  
 Busco seguir desarrollándome profesionalmente en el ámbito del desarrollo web donde pueda aportar mis conocimientos tanto en el front-end como en el back-end
 
 ---
