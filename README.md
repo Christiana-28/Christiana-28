@@ -2,7 +2,7 @@
 ---
 
 ##  Sobre mí
-Soy una estudiante de Desarrollo de Aplicaciones Web con gran motivación por crear soluciones digitales funcionales. Me caracterizo por ser responsable, adaptable y creativa, con interés en el desarrollo front-end. 
+Soy una estudiante de Desarrollo de Aplicaciones Web apasionada por la tecnología y por el proceso de transformar ideas en aplicaciones web. Me caracterizo por ser responsable, adaptable y creativa, con interés en el desarrollo Full Stack y en crear soluciones web funcionales, intuitivas y bien estructuradas.  
 Busco oportunidades como desarrolladora web junior, especialmente en front-end, donde pueda seguir aprendiendo y desarrollándome profesionalmente en el sector tecnológico.
 
 ---
