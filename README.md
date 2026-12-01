@@ -28,23 +28,37 @@ Busco seguir desarrollándome profesionalmente en el ámbito del desarrollo web 
 
 ## 🚀 Proyectos
 
-### 1. Curriculum Vitae Web
+### 1. Dinosaur Park
+Aplicación web para la gestión de un parque temático de dinosaurios. 
+
+🔗 Repositorio: https://github.com/26-27-LaSalleGraciaPHP/26-27-php-i-laravel-26-27-practica-php-2-group-13.git
+
+---
+
+### 2. Curriculum Vitae Web
 Currículum profesional desarrollado como sitio web.  
 
 🔗 Web: https://my-professional-web-cv.vercel.app/  
-🔗 Repositorio: https://github.com/LSG-markup-lang/0373-daw-pr1-Christiana-28  
+🔗 Repositorio: https://github.com/Christiana-28/cv-curriculum.git
 
 ---
 
-### 2. Travel Dashboard
+### 3. Pokémon Memory
+Juego interactivo de memoria en el que los jugadores deben encontrar parejas de Pokémon.
+
+🔗 Repositorio: https://github.com/Christiana-28/PracticaJS-pokememory.git 
+
+---
+
+### 4. Travel Dashboard
 Dashboard interactivo relacionado con viajes.  
 
 🔗 Web: https://travel-dashboard-sable.vercel.app/  
-🔗 Repositorio: https://github.com/LSG-markup-lang/pr2-daw-Christiana-28  
+🔗 Repositorio: https://github.com/Christiana-28/travel-dashboard.git 
 
 ---
 
-### 3. Analizador de Temperaturas Mensuales
+### 5. Analizador de Temperaturas Mensuales
 Aplicación en Java para analizar temperaturas mensuales.  
 
 🔗 Repositorio: https://github.com/Christiana-28/Java-Temperature-Analyzer  
